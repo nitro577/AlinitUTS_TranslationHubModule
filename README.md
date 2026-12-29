@@ -1,12 +1,12 @@
-Help to translate AG Subway Simulator Unlimited! Credits will be provided in the "About" section. Email us for more information: support@alinit.org
+Help to translate AG Subway Simulator Unlimited! Credits will be provided in the "About" section. Email us for more information: support@agtrainsim.inf.ua, bilov@agtrainsim.inf.ua
 
 # AlinitUTS_TranslationHubModule
 Alinit UTS Translation Hub module (preview version). This repository provides a sample dictionary for custom translations.
 The module currently integrated with AG Subway Simulator Unlimited (version 1.3.5 and higher) and [AG Subway Simulator 2](https://play.google.com/store/apps/details?id=com.AlinitProject.AGSubSim2).
 
-Translation file description available here: https://uts.alinit.org/docs/alinit-uts-translation-hub-module/
+Translation file description available here: [https://uts.alinit.org/docs/alinit-uts-translation-hub-module/](https://agtrainsim.inf.ua/alinit-uts-translation-hub-module/)
 
-If you want to make your own translation dictionary for AG Subway Simulator Unlimited, please contact support: support@alinit.org
+If you want to make your own translation dictionary for AG Subway Simulator Unlimited, please contact support: support@agtrainsim.inf.ua
 
 **Repository Structure**
 ```
